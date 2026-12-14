@@ -3,7 +3,7 @@
 The judge ranks, in order: an excuse a boss might really accept, funny through
 a twist or flat confession (no traffic, no sick pet), specific and small enough
 to be true, recognisable from anyone's week, one line with no setup.
-The pick turns the boss's own follow-ups into the reason, with an exact slot.
+The pick confesses the focus block was spent saying the work was almost done.
 Writes it to /output/entry.txt.
 """
 import os
@@ -15,7 +15,7 @@ CAP = 280  # the gate's character limit
 
 # Eight angles drafted against the brief; PICK names the one that lands on one read.
 CANDIDATES = [
-    "I blocked 2 to 4 to finish it, then spent it replying to your messages asking if it was done.",
+    "I blocked 2 to 4 for the report, then broke focus six times in Slack to say it was almost done.",
     "It was 90% done Monday. I've spent four days being scared of the last 10%.",
     "I finished it Thursday, reopened it to fix one comma, and rewrote the whole thing.",
     "It's late because I was in three meetings about why things are late.",
